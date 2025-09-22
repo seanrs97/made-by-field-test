@@ -107,9 +107,9 @@
       "total": "Total"
     },
     "message": "All orders shipped inclusive of duties and tax.",
-    "taxes_and_shipping_policy_at_checkout_html": "Tax and <a href=\"{{ link }}\" aria-label=\"Shipping policy\">shipping</a> calculated at checkout.",
+    "taxes_and_shipping_policy_at_checkout_html": "Tax and <a href=\"{{ link }}\" aria-label=\"Shipping policy\">shipping<\/a> calculated at checkout.",
     "taxes_included_but_shipping_at_checkout": "Tax included and shipping calculated at checkout.",
-    "taxes_included_and_shipping_policy_html": "Tax included. <a href=\"{{ link }}\" aria-label=\"Shipping policy\">Shipping</a> calculated at checkout.",
+    "taxes_included_and_shipping_policy_html": "Tax included. <a href=\"{{ link }}\" aria-label=\"Shipping policy\">Shipping<\/a> calculated at checkout.",
     "taxes_and_shipping_at_checkout": "Tax and shipping calculated at checkout."
   },
   "product": {
@@ -138,7 +138,7 @@
       "title": "Favourites",
       "add": "Add to favourites",
       "added": "Added to favourites",
-      "login_html": "<p><a href=\"/account/login\">Login to save.</a></p>"
+      "login_html": "<p><a href=\"\/account\/login\">Login to save.<\/a><\/p>"
     }
   },
   "collection": {

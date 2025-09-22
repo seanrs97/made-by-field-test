@@ -12,5 +12,7 @@
       }
     }
   },
-  "order": ["page"]
+  "order": [
+    "page"
+  ]
 }
