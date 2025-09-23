@@ -1,4 +1,44 @@
 {
-  "sections": {},
-  "order": []
+  "sections": {
+    "product_slideshow_xJkMP9": {
+      "type": "product-slideshow",
+      "blocks": {
+        "product_AtNk8j": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-blazer"
+          }
+        },
+        "product_UhAYHi": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-blazer-1"
+          }
+        },
+        "product_cDMkex": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-trousers"
+          }
+        },
+        "product_VFqmpp": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-trousers-1"
+          }
+        }
+      },
+      "block_order": [
+        "product_AtNk8j",
+        "product_UhAYHi",
+        "product_cDMkex",
+        "product_VFqmpp"
+      ],
+      "name": "Product slideshow",
+      "settings": {}
+    }
+  },
+  "order": [
+    "product_slideshow_xJkMP9"
+  ]
 }

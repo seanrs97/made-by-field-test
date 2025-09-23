@@ -1,0 +1,36 @@
+{% liquid 
+  assign product_blocks = section.blocks | where: "type", "product"
+%}
+<product-slideshow>
+  {% for block in product_blocks %}
+    {% render 'product-card', product: block.settings.product, section_settings: section.settings %}
+  {% endfor %}
+</product-slideshow>
+
+{% schema %}
+{
+  "name": "Product slideshow",
+  "settings": [
+      
+  ],
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Product",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product slideshow",
+      "category": "Product"
+    }
+  ]
+}
+{% endschema %}

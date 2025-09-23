@@ -1,0 +1,24 @@
+{% doc %}
+  This snippet is used to render a product card.
+
+  It is included in the following sections
+  - product-slideshow.liquid
+
+  @param {object} product - The product object
+  @param {object} section_settings - The settings object from the parent section
+{% enddoc %}
+
+{% liquid 
+  if product.featured_image != blank
+    assign product_image = product.featured_image
+  else 
+    assign product_image = 'poo'
+  endif
+%}
+
+<div>
+  {% render 'image', image: product.featured_image %}
+  {% if product.featured_image != blank %}
+  {% else %}
+  {% endif %}
+</div>
