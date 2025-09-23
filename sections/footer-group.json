@@ -2,12 +2,21 @@
   "type": "footer",
   "name": "Footer",
   "sections": {
+    "product_slideshow_VkQG6D": {
+      "type": "product-slideshow",
+      "name": "Product slideshow",
+      "settings": {}
+    },
     "footer": {
       "type": "footer",
-      "settings": {}
+      "settings": {
+        "menu": "main-menu",
+        "legal": "footer"
+      }
     }
   },
   "order": [
+    "product_slideshow_VkQG6D",
     "footer"
   ]
 }

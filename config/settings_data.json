@@ -1,5 +1,7 @@
 {
   "current": {
+    "placeholder": "shopify:\/\/shop_images\/product-02.jpg",
+    "favicon": "shopify:\/\/shop_images\/product-04.jpg",
     "color_schemes": {
       "primary": {
         "settings": {
@@ -23,6 +25,7 @@
           "secondary_button_text_hover": ""
         }
       }
-    }
+    },
+    "content_for_index": []
   }
 }

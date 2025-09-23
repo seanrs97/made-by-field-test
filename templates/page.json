@@ -10,9 +10,15 @@
         "contact_heading": "",
         "text_align": ""
       }
+    },
+    "product_slideshow_MDVN9F": {
+      "type": "product-slideshow",
+      "name": "Product slideshow",
+      "settings": {}
     }
   },
   "order": [
-    "page"
+    "page",
+    "product_slideshow_MDVN9F"
   ]
 }

@@ -119,7 +119,7 @@
         "type": "checkbox",
         "id": "klaviyo_bis",
         "label": "Enable back in stock signup?",
-        "info": "A ‘back in stock’ flow is also required."
+        "info": "A back in stock flow is also required."
       },
       {
         "type": "checkbox",

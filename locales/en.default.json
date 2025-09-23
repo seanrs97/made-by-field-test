@@ -124,7 +124,7 @@
     "out_of_stock": {
       "notify": "Notify me when available",
       "body": "Enter your details below to be notified when this item is back in stock.",
-      "success": "Thanks! We’ll email you as soon as this item is back in stock.",
+      "success": "Thanks! We'll email you as soon as this item is back in stock.",
       "error": "Something went wrong. Please check your details and try again.",
       "subscribe": "Add me to your email list."
     },
@@ -192,8 +192,8 @@
     },
     "addresses": {
       "title": "Addresses",
-      "description": "Your saved, preferred and previously used delivery address’.",
-      "saved": "Saved Address’",
+      "description": "Your saved, preferred and previously used delivery address'.",
+      "saved": "Saved Address'",
       "none": "No saved addresses.",
       "default": "Default",
       "add_new": "Add A New Address",
@@ -278,14 +278,14 @@
       "payment_status": "Payment status",
       "fulfillment_status": "Fulfillment status",
       "total": "Total",
-      "none": "You haven’t placed any orders yet.",
+      "none": "You haven't placed any orders yet.",
       "latest": "Latest Order",
       "previous": "Previous Orders"
     },
     "recover_password": {
       "title": "Password reset",
       "subtext": "We will send you an email to reset your password",
-      "success": "We’ve sent you an email with a link to update your password."
+      "success": "Weve sent you an email with a link to update your password."
     },
     "register": {
       "title": "Create account",
@@ -309,8 +309,8 @@
   },
   "gift_cards": {
     "issued": {
-      "title": "Here’s your gift card.",
-      "subtext": "Here’s your {{ value }} gift card for {{ shop }}",
+      "title": "Here's your gift card.",
+      "subtext": "Here's your {{ value }} gift card for {{ shop }}",
       "gift_card_code": "Gift card code",
       "shop_link": "Continue shopping",
       "remaining_html": "Available balance<br>{{ balance }}",

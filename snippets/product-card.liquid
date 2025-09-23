@@ -12,13 +12,19 @@
   if product.featured_image != blank
     assign product_image = product.featured_image
   else 
-    assign product_image = 'poo'
+    assign product_image = 'placeholder-image.jpg'
   endif
-%}
+%} 
 
-<div>
-  {% render 'image', image: product.featured_image %}
+<div class="">
   {% if product.featured_image != blank %}
-  {% else %}
+    <div class="relative">
+      {% render 'image', image: product.featured_image, class: 'object-cover' %}
+    </div>  
   {% endif %}
-</div>
+  <div class="">
+    <h3>{{ product.title }}</h3>
+    <p>{{ product.selected_or_first_available_variant }}</p>
+    {% render 'price', product: product, class: '' %}
+  </div>
+</div> 

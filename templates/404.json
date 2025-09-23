@@ -3,9 +3,15 @@
     "404": {
       "type": "404",
       "settings": {}
+    },
+    "product_slideshow_MPzJhW": {
+      "type": "product-slideshow",
+      "name": "Product slideshow",
+      "settings": {}
     }
   },
   "order": [
-    "404"
+    "404",
+    "product_slideshow_MPzJhW"
   ]
 }
