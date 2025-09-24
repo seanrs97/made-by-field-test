@@ -1,12 +1,16 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "type": "footer",
   "name": "Footer",
   "sections": {
-    "product_slideshow_VkQG6D": {
-      "type": "product-slideshow",
-      "name": "Product slideshow",
-      "settings": {}
-    },
     "footer": {
       "type": "footer",
       "settings": {
@@ -16,7 +20,6 @@
     }
   },
   "order": [
-    "product_slideshow_VkQG6D",
     "footer"
   ]
 }

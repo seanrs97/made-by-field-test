@@ -9,22 +9,36 @@
 {% enddoc %}
 
 {% liquid 
-  if product.featured_image != blank
-    assign product_image = product.featured_image
-  else 
-    assign product_image = 'placeholder-image.jpg'
-  endif
+  assign default_variant = product.selected_or_first_available_variant
+  assign color_options = product.options_with_values | where: "name", "Color" | first
+  assign colors_size = color_options.values | size
+  assign default_color = color_options.values | first
+
 %} 
 
-<div class="">
+<div class="min-w-[200px] {{ class }}">
+  {% comment %} featured image {% endcomment %}
   {% if product.featured_image != blank %}
     <div class="relative">
-      {% render 'image', image: product.featured_image, class: 'object-cover' %}
+      {% render 'image', image: product.featured_image, class: 'object-cover aspect-[3/4]' %}
     </div>  
   {% endif %}
-  <div class="">
-    <h3>{{ product.title }}</h3>
-    <p>{{ product.selected_or_first_available_variant }}</p>
-    {% render 'price', product: product, class: '' %}
+  <div class="pt-3 px-5">
+    <div class="flex justify-between items-between gap-2">
+      {% comment %} title {% endcomment %}
+      <h3 class="leading-[150%] tracking-normal font-sans text-[0.813rem]">{{ product.title }}</h3>
+      {% comment %} additional colors {% endcomment %}
+      {% if colors_size > 1 %}
+        <span class="leading-[150%] tracking-normal font-sans text-[0.75rem] cursor-pointer text-nowrap">
+          {{ '+ ' | append: colors_size | append: ' Colours' }}
+        </span>
+      {% endif %}
+    </div>
+    {% comment %} default color variant option {% endcomment %}
+    {% if default_color != blank %}
+      <p class="leading-[150%] tracking-normal font-sans text-[0.75rem]">{{ default_color }}</p>
+    {% endif %}
+    {% comment %} price {% endcomment %}
+    {% render 'price', product: default_variant, class: 'text-[0.75rem] leading-[150%] tracking-normal font-sans pt-[0.875rem]' %}
   </div>
 </div> 
