@@ -17,8 +17,8 @@
   }
 {% endstyle %}
 
-<product-slideshow class="flex flex-col {% if section.settings.vertical_padding %} py-10 {% endif %}" style="background: {{ section.settings.background_color }};">
-  <div class="flex justify-between items-center w-full pb-20 px-5 max-w-[96rem] mx-auto">
+<product-slideshow class="flex flex-col {% if section.settings.vertical_padding %}py-10 | tablet:py-[60px] {% endif %}" style="background: {{ section.settings.background_color }};">
+  <div class="flex justify-between items-center w-full pb-20 px-5 max-w-[96rem] mx-auto {% if section.settings.hide_header_on_mobile %} | tablet:hidden{% endif %}">
     {% comment %} section heading {% endcomment %}
     {% if heading != blank %}
       <h2 class="text-[1.375rem] leading-[130%] tracking-normal font-sans">{{ heading }}</h2>
@@ -73,6 +73,13 @@
       "label": "Add vertical padding",
       "default": true,
       "info": "Add 40px padding to the top and bottom of this section"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_header_on_mobile",
+      "info": "Hide the heading and shop all link on mobile & tabletdevices",
+      "label": "Hide header on mobile",
+      "default": true
     }
   ],
   "blocks": [

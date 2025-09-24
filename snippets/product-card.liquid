@@ -37,7 +37,7 @@
   endfor
 %}
 
-<div class="min-w-[200px] {{ class }}">
+<div class="min-w-[254px] {{ class }}">
   {% if product.featured_image != blank %}
     <div class="relative">
 
@@ -69,7 +69,7 @@
                 assign is_sold_out = false
               endif
             %}
-            <span class="text-[0.75rem] leading-[150%] tracking-normal font-sans cursor-pointer {% if is_sold_out %} text-[#B4B4B4] cursor-auto {% endif %}">
+            <span class="text-[0.75rem] leading-[150%] tracking-normal font-sans cursor-pointer hover:underline {% if is_sold_out %} text-[#B4B4B4] cursor-auto hover:no-underline {% endif %}">
               {{ option }}
             </span>
           {% endfor %}
@@ -77,21 +77,26 @@
       {% endif %}
     </div>  
   {% endif %}
-  <div class="pt-3 px-5">
-    <div class="flex justify-between items-between gap-2">
-      {% comment %} title {% endcomment %}
-      <h3 class="leading-[150%] tracking-normal font-sans text-[0.813rem]">{{ product.title }}</h3>
+  <div class="pt-3 px-5 | tablet:px-3">
+    <div class="flex justify-between items-between gap-2 | tablet:items-end">
+
+      <div class="flex flex-col">
+        {% comment %} title {% endcomment %}
+        <h3 class="leading-[150%] tracking-normal font-sans text-[0.813rem]">{{ product.title }}</h3>
+        {% comment %} default color variant option {% endcomment %}
+        {% if default_color != blank %}
+          <p class="leading-[150%] tracking-normal font-sans text-[0.75rem]">{{ default_color }}</p>
+        {% endif %}
+      </div>
+
       {% comment %} additional colors {% endcomment %}
       {% if colors_size > 1 %}
-        <span class="leading-[150%] tracking-normal font-sans text-[0.75rem] cursor-pointer text-nowrap">
+        <span class="leading-[150%] tracking-normal font-sans text-[0.75rem] cursor-pointer | tablet:opacity-[0.54]">
           {{ '+ ' | append: colors_size | append: ' Colours' }}
         </span>
       {% endif %}
     </div>
-    {% comment %} default color variant option {% endcomment %}
-    {% if default_color != blank %}
-      <p class="leading-[150%] tracking-normal font-sans text-[0.75rem]">{{ default_color }}</p>
-    {% endif %}
+
     {% comment %} price {% endcomment %}
     {% render 'price', product: default_variant, class: 'text-[0.75rem] leading-[150%] tracking-normal font-sans pt-[0.875rem]' %}
   </div>
