@@ -6,6 +6,11 @@
 
   @param {object} product - The product object
   @param {object} section_settings - The settings object from the parent section
+
+  note: 
+  This file would typically include additional elements such as an "Add to cart" button. 
+  Along with this, there would also be a product form which would handle submitting the product to the cart.
+  A JavaScript file would be used to handle the functionality of the product form, along with any additional JS. This would likely be called product-card.js or something similar.
 {% enddoc %}
 
 {% liquid 
@@ -115,5 +120,7 @@
 
     {% comment %} price {% endcomment %}
     {% render 'price', product: default_variant, class: 'text-[0.75rem] leading-[150%] tracking-normal font-sans pt-[0.875rem]' %}
+
+    {% comment %} Add to cart button would go here in a typical build {% endcomment %}
   </div>
 </div> 
