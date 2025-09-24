@@ -8,8 +8,11 @@ export default (() => {
         }
 
         connectedCallback() {
-          console.log('hello there, i have awoken');
-          console.info('Product slideshow component has been initialised on the page.');
+          this.addEventListeners();
+        }
+        
+        addEventListeners() {
+          
         }
       }
     );
