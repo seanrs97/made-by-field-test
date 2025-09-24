@@ -24,10 +24,13 @@
         type="module"
         defer
       ></script>
-      <custom-component>
-        I am an example component. This is the format to create a custom component. All components
-        within `src/javascript/components` will be bundled into the `assets` folder.
-      </custom-component>
+
+      {% comment %} product slideshow component {% endcomment %}
+      <script 
+        src="{{- 'product-slideshow.js' | prepend: prefix | asset_url -}}" 
+        type="module" 
+        defer>
+      </script>
     </main>
 
     {%- liquid

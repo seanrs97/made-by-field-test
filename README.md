@@ -14,7 +14,7 @@ Here are the Figma links:
 ## Notes and hints for the build
 
 - Product imagery is in the `assets` folder.
-- The product badge, wishlist icon number of colours and sizes/variants should appear on hover
+- The product badge, wishlist icon, number of colours and sizes/variants should appear on hover
 - The `+ 6 Colours` can be hardcoded
 - The section is static on desktop and a slider on mobile
 - The title and CTA that sit above the slider should be sticky and aligned/"stuck" to the bottom of the viewport in scroll

@@ -8,6 +8,133 @@
  * ------------------------------------------------------------
  */
 {
-  "sections": {},
-  "order": []
+  "sections": {
+    "1758732845a414c00b": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_daec4e7_EFzjPq": {
+          "type": "ai_gen_block_daec4e7",
+          "settings": {
+            "show_overlay": true,
+            "overlay_opacity": 0.3,
+            "heading": "Welcome to our store",
+            "subheading": "Discover our amazing collection of products",
+            "button_text": "Shop now",
+            "button_link": "",
+            "section_height": 700,
+            "content_width": 600,
+            "content_alignment": "center",
+            "text_alignment": "center",
+            "heading_size": 48,
+            "subheading_size": 18,
+            "background_color": "#f4f4f4",
+            "text_color": "#ffffff",
+            "button_color": "#000000",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#333333",
+            "button_hover_text_color": "#ffffff",
+            "button_border_radius": 4
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_daec4e7_EFzjPq"
+      ],
+      "settings": {}
+    },
+    "product_slideshow_xJkMP9": {
+      "type": "product-slideshow",
+      "blocks": {
+        "product_AtNk8j": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-blazer"
+          }
+        },
+        "product_UhAYHi": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-blazer-1"
+          }
+        },
+        "product_cDMkex": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-trousers"
+          }
+        },
+        "product_VFqmpp": {
+          "type": "product",
+          "settings": {
+            "product": "tailored-linen-trousers-1"
+          }
+        }
+      },
+      "block_order": [
+        "product_AtNk8j",
+        "product_UhAYHi",
+        "product_cDMkex",
+        "product_VFqmpp"
+      ],
+      "name": "Product slideshow",
+      "settings": {
+        "background_color": "#ffffff",
+        "heading": "One suit, suits all",
+        "link": "/",
+        "link_text": "Shop now",
+        "vertical_padding": true,
+        "hide_header_on_mobile": true
+      }
+    },
+    "17587431511dc5b428": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_2779d16_kdAtzj": {
+          "type": "ai_gen_block_2779d16",
+          "settings": {
+            "featured_product": "",
+            "button_text": "Shop now",
+            "layout": "image_left",
+            "image_aspect_ratio": "4/3",
+            "max_width": 1200,
+            "content_gap": 60,
+            "section_padding": 50,
+            "show_vendor": true,
+            "show_description": true,
+            "show_price": true,
+            "background_color": "#ffffff",
+            "title_color": "#000000",
+            "vendor_color": "#666666",
+            "description_color": "#333333",
+            "price_color": "#000000",
+            "title_font_size": 32,
+            "vendor_font_size": 12,
+            "description_font_size": 16,
+            "price_font_size": 20,
+            "button_background": "#000000",
+            "button_text_color": "#ffffff",
+            "button_border_color": "#000000",
+            "button_hover_background": "#333333",
+            "button_hover_text_color": "#ffffff",
+            "button_hover_border_color": "#333333",
+            "button_font_size": 16,
+            "button_padding": 14,
+            "button_border_radius": 4,
+            "image_border_radius": 8
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_2779d16_kdAtzj"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "1758732845a414c00b",
+    "product_slideshow_xJkMP9",
+    "17587431511dc5b428"
+  ]
 }
