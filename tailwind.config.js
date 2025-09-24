@@ -97,6 +97,9 @@ module.exports = {
       'scrolling-lg': ['var(--text-scrolling-lg)', '1.5em'],
     },
     extend: {
+      width: {
+        'size-options': 'calc(100% - 20px)'
+      },
       lineHeight: {
         tight: '1.2',
         snug: '1.3',
